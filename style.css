@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f9fafb;
+    color: #1f2937;
+}
+
+/* Navbar */
+.navbar {
+    background: #111827;
+    color: white;
+    padding: 18px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo span {
+    color: #38bdf8;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.btn {
+    background: #38bdf8;
+    color: #111827;
+    padding: 8px 14px;
+    border-radius: 6px;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: linear-gradient(to bottom, #e0f2fe, #f9fafb);
+}
+
+.hero h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: auto;
+    color: #374151;
+}
+
+.cta-btn {
+    display: inline-block;
+    margin-top: 25px;
+    background: #2563eb;
+    color: white;
+    padding: 14px 26px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+/* Features */
+.features {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 25px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* How it works */
+.how {
+    background: #f1f5f9;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.how ol {
+    max-width: 400px;
+    margin: auto;
+    text-align: left;
+}
+
+.how li {
+    margin-bottom: 15px;
+}
+
+/* CTA */
+.cta {
+    padding: 70px 20px;
+    text-align: center;
+    background: #2563eb;
+    color: white;
+}
+
+/* Footer */
+footer {
+    background: #111827;
+    color: #9ca3af;
+    text-align: center;
+    padding: 20px;
+}
